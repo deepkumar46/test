@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto Gallery</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header><nav><a class="logo" href="#">AUTO<span>GALLERY</span></a><a href="#cars">Explore cars</a></nav></header>
+  <main>
+    <section class="hero"><p class="eyebrow">THE OPEN ROAD AWAITS</p><h1>Find your next drive.</h1><p>Explore a collection of cars, from everyday hatchbacks to adventurous SUVs.</p><a class="button" href="#cars">Browse collection</a></section>
+    <section id="cars" class="collection"><h2>Explore our cars</h2><p>Choose a category or search by name.</p>
+      <div class="filters"><label>Search cars <input id="search" type="search" placeholder="e.g. SUV or City"></label><label>Category <select id="category"><option value="all">All cars</option><option value="SUV">SUV</option><option value="Sedan">Sedan</option><option value="Hatchback">Hatchback</option></select></label></div>
+      <div id="car-list" class="car-grid"></div><p id="empty" hidden>No cars match your search.</p>
+      <noscript>Please enable JavaScript to view the car collection.</noscript>
+    </section>
+  </main>
+  <dialog id="details"><button id="close" class="close" aria-label="Close details">×</button><div id="detail-content"></div></dialog>
+  <footer>AutoGallery · A static website demo</footer>
+</body>
+</html>

@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #182334; background: #f4f6f9; line-height: 1.6; }
+header { background: #101c2c; color: white; }
+nav { max-width: 1100px; margin: auto; padding: 18px 24px; display: flex; justify-content: space-between; align-items: center; }
+nav a { color: white; text-decoration: none; }
+.logo { font-weight: bold; letter-spacing: 2px; }
+.logo span { color: #63d9c4; }
+.hero { background: linear-gradient(120deg, #101c2c, #254a62); color: white; padding: 85px 24px; text-align: center; }
+.eyebrow { color: #63d9c4; letter-spacing: 3px; font-size: 12px; font-weight: bold; }
+h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.1; margin: 16px 0; }
+h2 { margin-bottom: 4px; }
+.button, .view { display: inline-block; border: 0; border-radius: 7px; background: #087d70; color: white; padding: 11px 20px; text-decoration: none; cursor: pointer; font: inherit; font-weight: bold; }
+.hero .button { background: #63d9c4; color: #102a30; margin-top: 16px; }
+.collection { max-width: 1100px; margin: auto; padding: 40px 24px 65px; }
+.filters { display: flex; gap: 16px; flex-wrap: wrap; margin: 24px 0; }
+.filters label { display: grid; gap: 5px; flex: 1 1 200px; font-size: 14px; font-weight: bold; }
+input, select { width: 100%; padding: 12px; border: 1px solid #cbd3dc; border-radius: 6px; background: white; font: inherit; }
+.car-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 22px; }
+.car-card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 3px 16px #17253612; }
+.car-card svg, dialog svg { display: block; width: 100%; height: auto; }
+.card-body { padding: 20px; }
+.card-body h3 { margin: 8px 0; font-size: 22px; }
+.tag { font-size: 12px; color: #087d70; font-weight: bold; text-transform: uppercase; }
+.price { font-size: 20px; font-weight: bold; }
+.specs { color: #526071; font-size: 14px; }
+.view:hover, .button:hover { filter: brightness(.9); }
+dialog { border: 0; border-radius: 14px; width: min(500px, 92vw); padding: 24px; color: inherit; }
+dialog::backdrop { background: #101c2cb0; }
+.close { float: right; border: 0; background: transparent; font-size: 28px; cursor: pointer; }
+footer { background: #101c2c; color: white; padding: 22px; text-align: center; font-size: 14px; }
